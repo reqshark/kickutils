@@ -18,7 +18,7 @@ const pre = {
 module.exports = {
   print, pstr,
 }
-
+// keep print and pstr separate for backwards compatibility
 function print (str, color){
   return pre[color](str)
 }
